@@ -57,7 +57,7 @@ Passionate web developer who loves building modern, responsive, user-friendly ap
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=somathmorm4-ai&bg_color=00000000&color=65a30d&line=65a30d&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://ghchart.rshah.org/65a30d/somathmorm4-ai" alt="Somath's GitHub contribution graph" />
 </p>
 
 ### 💭 Dev Quote
@@ -67,4 +67,5 @@ Passionate web developer who loves building modern, responsive, user-friendly ap
 </p>
 
 ---
+
 <p align="center"><i>⭐️ From <a href="https://github.com/somathmorm4-ai">somathmorm4-ai</a></i></p>
